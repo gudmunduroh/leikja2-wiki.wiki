@@ -4,6 +4,13 @@
 Planið fyrir "Exfire" var post-modern top-down 3d stragedy shooter þar sem þú stjórnar squad í ýmsum verkefnum.
 við vorum með margar hugmyndir stútfullar af contenti í leikinn og allt leit vel út og við vorum svo vissir að við höfðum valið það besta til að gera.
 
+### Höfundar
+Guðmundur Óli Halldórsson
+
+Helgi Steinarr Júlíusson
+
+Þórður Jónatansson (Tóti)
+### Verkefnaskipting
 ### Hvað gerðist
 Löng saga stutt - Það var of mikið tal en of lítið action.
 
