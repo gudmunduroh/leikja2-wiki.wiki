@@ -1,1 +1,2 @@
-Welcome to the leikja2-wiki wiki!
+# Leikja2 Github Wiki fyrir leikinn Exfire
+* Síður til hægri.
