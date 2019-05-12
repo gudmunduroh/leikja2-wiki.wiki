@@ -1,0 +1,1 @@
+[GDD HÉR](https://docs.google.com/document/d/1GHX3j60AT6ZTcKYM8QSMxQtY8ZFieAz1FJmp9Mbvz3M/edit#heading=h.ehy162nm9xas)
